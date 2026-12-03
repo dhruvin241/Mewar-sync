@@ -5,191 +5,194 @@
 <h1 align="center">Mewar Sync</h1>
 
 <p align="center">
-  <b>A digital bahi-khata, stockroom and showroom for the artisans of Udaipur.</b><br/>
-  Ledger · Udhaar (credit) · Inventory · Heritage map · Artisan directory
-</p>
-
-<p align="center">
-  <a href="MewarSync-Demo/video/MewarSync-preview.mp4">▶ Watch the preview video</a>
+  A bahi-khata, stockroom and showroom in one app, for the artisans of Udaipur.<br/>
+  <a href="MewarSync-Demo/video/MewarSync-preview.mp4">▶ Watch the 20-second preview</a>
 </p>
 
 ---
 
-## What it is
+## Why we made this
 
-Udaipur's painters, carvers and craftspeople still keep accounts the traditional way — a cloth-bound **bahi-khata** (ledger), a mental list of who owes what (**udhaar**), and stock counted by eye. Visitors, meanwhile, struggle to find genuine workshops among the tourist shops.
+If you walk into a pichwai or miniature painting workshop in Udaipur, the accounts are usually in a red cloth **bahi-khata**. Who owes money (**udhaar**) is mostly remembered, and stock is counted by looking at the shelf. It works, until a busy season comes and things start slipping.
 
-**Mewar Sync** connects both sides:
+Tourists have the opposite problem. They want to buy from the person who actually made the piece, but in the old city it's hard to tell a real workshop from a shop selling machine prints.
 
-- **For artisans** — a simple business workspace: record sales and expenses, track credit, keep stock in step with sales, print statements, and publish their crafts to a public gallery.
-- **For visitors** — a heritage map of Udaipur's palaces, lakes and bazaars with the workshops of real artisans pinned on it, artisan profiles, direct messaging, a translator and an AI authenticity check.
+So Mewar Sync does two things:
 
-The interface is deliberately calm and modern — a light, Apple-style design with a quiet Udaipur identity: a sun-in-jharokha emblem, fine antique-gold lines and a barely-visible jaali (lattice) texture.
+- **Artisans** get a simple place to write down sales and expenses, keep track of udhaar, keep stock in step with what they sell, print statements and put their work in a public gallery.
+- **Visitors** get a map of Udaipur's palaces, lakes and bazaars with real artisans' workshops pinned on it. They can open an artisan's profile, message them, use the translator, and ask the AI if a piece looks hand-painted.
+
+We kept the look light and quiet, with a few Udaipur touches: a sun-in-jharokha logo, thin gold lines, and a jaali pattern in the background that you'll only notice if you look for it.
 
 ---
 
-## A tour of the system
+## Screens
 
-### Artisan overview
-The day at a glance: **today's galla** (cash in hand from paid entries), money still to collect and to pay, stock that is running low, a cash-flow chart and recent activity.
+**Artisan overview.** The day at a glance: today's galla (cash that actually came in), money still to collect, money still to pay, stock that's running low, a cash-flow chart and recent entries.
 
 ![Artisan overview](MewarSync-Demo/screenshots/01-artisan-overview.png)
 
-### Recording an entry
-Every sale, stock purchase, expense or personal payment goes through one form. Totals are calculated as you type, stock levels are shown for the item being sold, and entries can be marked **paid now** or **udhaar — pay later**.
+**New entry.** Sales, stock purchases, expenses and personal money all go through the same form. The total updates as you type, it shows how much of the item is left in stock, and you choose "paid now" or "udhaar, pay later".
 
 ![New ledger entry](MewarSync-Demo/screenshots/02-new-ledger-entry.png)
 
-### Udhaar (credit)
-Credit is split into what customers owe the artisan and what the artisan owes suppliers. Marking an entry as settled moves it into today's ledger as cash — exactly once, even if the button is pressed twice.
+**Udhaar.** What customers owe you and what you owe suppliers are kept in two separate lists. When someone pays, you mark it settled and it moves into today's cash. Pressing the button twice won't count it twice.
 
 ![Udhaar](MewarSync-Demo/screenshots/03-udhaar-credit.png)
 
-### Inventory
-Stock value at cost, items running low or out of stock, and purchased versus self-made pieces. Sales automatically draw down stock; stock purchases add to it.
+**Inventory.** Stock value at cost, what's running low or finished, and what was bought versus made in the workshop. A sale takes stock out on its own, and a stock purchase adds it back.
 
 ![Inventory](MewarSync-Demo/screenshots/04-inventory.png)
 
-### Reports
-Pick a period (today, this week, this month, custom) to see money in and out, profit, and a running-balance statement that can be printed or downloaded as CSV.
+**Reports.** Pick today, this week, this month or your own dates. You get money in, money out, profit and a running-balance statement you can print or download as CSV.
 
 ![Reports](MewarSync-Demo/screenshots/05-reports.png)
 
-### Visitor heritage map
-Heritage sites, markets and artisan workshops on one map, with ticket prices, a visit-cost planner, an audio guide and AI-suggested activities.
+**Heritage map (visitors).** Palaces, markets and workshops on one map, with ticket prices, a trip-cost planner, an audio guide and suggested things to do.
 
 ![Heritage map](MewarSync-Demo/screenshots/06-visitor-heritage-map.png)
 
-### Finding an artisan's workshop
-Tapping a workshop pin shows the artisan, with directions, their full profile and a way to message them.
+**A workshop on the map.** Tap a pin to see the artisan, get directions, open their profile or send them a message.
 
 ![Artisan workshop on the map](MewarSync-Demo/screenshots/07-artisan-workshop-on-map.png)
 
-### Artisan directory
-Browse artisans by craft, open their gallery of pieces, like their work and start a conversation.
+**Artisan directory.** Browse by craft, look through an artisan's pieces, like their work and start a chat.
 
 ![Artisan directory](MewarSync-Demo/screenshots/08-artisan-directory.png)
 
 ---
 
-## Who uses it
+## Who can do what
 
-| Role | What they can do |
+| Account | What they get |
 | --- | --- |
-| **Artisan** | Overview, ledger (business & personal), inventory, udhaar, reports, gallery, *Scan to list*, messages, settings |
-| **Visitor** | Explore map, artisan directory and profiles, messaging, translator, authenticity check, settings |
-| **Administrator** | Curate photos for heritage sites and markets |
+| Artisan | Overview, ledger (business and personal), inventory, udhaar, reports, gallery, Scan to list, messages, settings |
+| Visitor | Map, artisan directory and profiles, messages, translator, authenticity check, settings |
+| Admin | Picks the photos shown for heritage sites and markets |
 
-Roles are fixed when an account is created. Nobody can promote themselves to administrator from the app.
-
----
-
-## Key features
-
-**Bahi-khata ledger**
-- Sales, stock purchases, other expenses, and personal money given or received.
-- Amounts are validated to the paisa; negative, zero or impossible values are rejected rather than silently "fixed".
-- Editing or deleting a sale puts stock back automatically, so the ledger and stockroom never drift apart.
-
-**Udhaar tracking**
-- Receivables and payables are kept separate.
-- Settling credit moves it into the cash ledger on the day it is paid.
-
-**Inventory**
-- Low-stock and out-of-stock flags, valuation at cost, purchased vs. made in workshop.
-- Overselling is impossible: two sales racing for the last item cannot both succeed.
-- Duplicate items can be merged in one step.
-
-**Scan to list**
-- Photograph a piece; an AI curator drafts a title, story and suggested price.
-- The artisan reviews and edits everything before it is published.
-
-**Voice entry** *(built, currently hidden)*
-- Speak an entry in Hindi, Mewari or English — "2 pichwai bechi 6000 mein".
-- The spoken words become an editable draft; nothing is saved until the artisan confirms.
-
-**For visitors**
-- Interactive Udaipur map with entry fees, timings, Mewari phrases and a trip-cost estimator.
-- Direct chat with artisans, with read receipts.
-- Translator between English, Hindi, Marwari and Mewari.
-- AI authenticity check — an opinion on whether a piece looks hand-painted, clearly labelled as not a certificate.
-
-**Help assistant** — an in-app AI guide that explains how to use the system.
-
-**Languages** — navigation is available in English, Hindi and Marwari.
+You choose artisan or visitor when you sign up, and that's fixed. There's no button anywhere in the app that makes you an admin.
 
 ---
 
-## How the system works
+## Things worth knowing
+
+**The ledger is strict about money.** Amounts are checked down to the paisa. Zero, negative or nonsense amounts are rejected with a message instead of being quietly "fixed". If you edit or delete a sale, the stock goes back on the shelf, so the books and the stockroom always match.
+
+**You can't sell the same piece twice.** If two sales race for the last item, only one goes through.
+
+**Scan to list.** Take a photo of a piece and the AI suggests a title, a short story and a price. The artisan checks and edits all of it before anything is published.
+
+**Voice entry** is built but switched off for now (`VITE_ENABLE_VOICE`). You say something like "2 pichwai bechi 6000 mein" in Hindi, Mewari or English and it fills in a draft. Nothing is saved until you confirm.
+
+**For visitors:** entry fees and timings on the map, a few Mewari phrases, a trip-cost estimate, chat with read receipts, and a translator for English, Hindi, Marwari and Mewari. The authenticity check gives an opinion only, and the app says clearly that it's not a certificate.
+
+**Help assistant.** There's an AI guide inside the app that explains how to use each screen.
+
+**Languages.** Menus are available in English, Hindi and Marwari.
+
+**AI never touches the books by itself.** Every AI answer (drafts, descriptions, prices, opinions) is shown to a person first.
+
+---
+
+## How it's put together
 
 ```
-┌──────────────────────────┐        ┌───────────────────────────────┐
-│  Web app (React + Vite)  │──────▶ │  Firebase Authentication      │
-│  · artisan workspace     │        │  Cloud Firestore (data)       │
-│  · visitor explorer      │◀────── │  protected by security rules  │
-└────────────┬─────────────┘        └───────────────────────────────┘
-             │ signed-in requests
-             ▼
-┌──────────────────────────┐        ┌───────────────────────────────┐
-│  Mewar Sync API (Node)   │──────▶ │  Google Gemini (AI)           │
-│  · verifies sign-in      │        └───────────────────────────────┘
-│  · checks role & limits  │
-│  · validates AI answers  │        Cloudinary — image hosting
-└──────────────────────────┘        OpenStreetMap — maps & search
+Browser (React + Vite)  ───▶  Firebase Auth + Firestore  (locked down by firestore.rules)
+        │
+        │ signed-in requests only
+        ▼
+API server (Node + Express)  ───▶  Google Gemini (AI)
+   checks who you are, your role,
+   rate limits, and the AI's answers
+
+Photos: Cloudinary      Maps: OpenStreetMap (Leaflet)
 ```
 
-- **Web app** — React 19 single-page app with a shared design system (tokens, glass surfaces, accessible dialogs and forms).
-- **Data** — Firebase Authentication for accounts and Cloud Firestore for records. Every ledger, stock and credit record belongs to one artisan, and the database itself refuses any other account's reads or writes.
-- **Transactions** — a sale and its stock change are written together or not at all. Each entry carries a one-time ID, so retries and double taps cannot create duplicates.
-- **API server** — the only place the AI key lives. It confirms who is calling, checks their role (e.g. only artisans can parse ledger entries), limits request rates, and validates everything the AI returns before it reaches the app.
-- **AI is advisory only** — every AI output (voice drafts, product descriptions, prices, authenticity opinions) is shown to a person to review. It never writes to the books on its own.
+- **Front end:** React 19, Vite, Tailwind, Leaflet for maps, Recharts for the charts.
+- **Data:** every ledger, stock and udhaar record belongs to one artisan, and Firestore itself refuses reads or writes from anyone else.
+- **Sales and stock are saved together.** Either both save or neither does. Each entry has its own one-time ID, so a retry or a double tap can't create a copy.
+- **API server:** the only place the Gemini key lives. It checks who's calling and what role they have (only artisans can turn speech into ledger entries, for example), limits how often people can call it, and checks the AI's reply before it reaches the app.
 
 ---
 
-## Security & data integrity
+## Running it on your machine
 
-- Each artisan's ledger, stock, credit and messages are private to them; conversations are private to their two participants.
-- Roles cannot be self-assigned. Products cannot mark themselves "verified" — only an administrator can.
-- Every write is checked for allowed fields, types and ranges, both in the app and in the database rules.
-- Signed-in identity is verified on the server; the AI key never reaches the browser.
-- Printed reports and CSV exports are protected against injected code and spreadsheet formulas.
-- Strict security headers (Content Security Policy, clickjacking protection) are applied in production.
+You'll need **Node 22.18 or newer** (the server runs `.ts` files directly), a Firebase project, and optionally a Gemini key and a Cloudinary account.
 
-The full audit — findings, fixes and remaining risks — is in [`docs/AUDIT_REPORT.md`](docs/AUDIT_REPORT.md).
+```bash
+git clone https://github.com/dhruvin241/Mewar-sync.git
+cd Mewar-sync
+npm install
+cp .env.example .env     # then fill in your own values
+npm run dev              # starts the API on :8787 and the web app with Vite
+```
 
----
+What goes in `.env`:
 
-## Quality
-
-The system is covered by automated tests at every layer:
-
-| Layer | What is tested |
+| Setting | What it's for |
 | --- | --- |
-| Business logic | Money, ledger totals, udhaar, stock matching, voice-draft safety |
-| API server | Sign-in checks, roles, input limits, rate limits, safe errors, security headers |
-| Database rules | Tenant isolation, privilege escalation, field tampering, chat privacy |
-| Data layer | Atomic sales, oversell races, edit/delete stock reconciliation, settlement |
-| End-to-end | Real browser flows for artisans and visitors, plus layout checks from 360 px phones to 1920 px desktops |
+| `GEMINI_API_KEY` | AI features. Leave it out and those features just say "not available"; everything else still works. |
+| `VITE_FIREBASE_*` | Your Firebase web app settings (from the Firebase console). |
+| `VITE_CLOUDINARY_CLOUD_NAME`, `VITE_CLOUDINARY_UPLOAD_PRESET` | Photo uploads. |
+| `VITE_ENABLE_VOICE` | Set to `true` to show voice entry. |
+| `PORT` | API port, 8787 by default. |
 
----
+Don't want to touch a real Firebase project? Uncomment the emulator lines at the bottom of `.env.example`, set `AI_PROVIDER=mock` for fake AI answers, and run `npm run emulators` in another terminal.
 
-## Project structure
+Other useful commands:
 
-```
-App.tsx                  app shell, routing and sign-in states
-components/ui            design system — buttons, forms, dialogs, cards, toasts
-components/layout        sidebar, toolbar, error handling
-components/Artisan       overview, ledger, inventory, udhaar, reports, gallery, scan to list, settings
-components/Visitor       heritage map, artisan directory, profiles, product view
-components/…             messenger, help assistant, translator, authenticity check, voice
-lib/                     business rules — money, ledger, inventory, voice, dates
-services/                Firebase, data access, API client
-server/                  API server — sign-in checks, roles, AI integration, security headers
-firestore.rules          database access rules
-tests/                   unit, API, rules, integration and end-to-end tests
-MewarSync-Demo/          screenshots and preview video
+```bash
+npm run build            # production build
+npm start                # serve the build + API
+npm test                 # unit and API tests
+npm run test:rules       # Firestore rules tests (uses the emulator)
+npm run test:integration # data-layer tests against the emulators
+npm run test:e2e         # browser tests with Playwright
 ```
 
 ---
 
-<p align="center"><i>Khamma Ghani — made for the artisans of Mewar.</i></p>
+## Security and tests
+
+- Ledgers, stock, udhaar and messages are private to their owner. A chat is only visible to the two people in it.
+- Nobody can make themselves an admin, and a product can't mark itself "verified". Only an admin can do that.
+- Every write is checked twice, once in the app and again in the database rules, for allowed fields, types and ranges.
+- Printed reports and CSV downloads are cleaned so a product name can't sneak in code or spreadsheet formulas.
+- In production the server sends strict security headers (Content Security Policy, no framing).
+
+Tests cover each layer: money and udhaar logic, the API (sign-in, roles, limits, errors), the database rules (one artisan can't read another's data), the data layer (oversell races, stock going back on edit/delete), and full browser runs on screens from 360 px phones to 1920 px desktops.
+
+The full security review, with what was found and fixed and what's still open, is in [`docs/AUDIT_REPORT.md`](docs/AUDIT_REPORT.md).
+
+---
+
+## Where things live
+
+```
+App.tsx               app shell, routing, sign-in states
+components/ui         buttons, forms, dialogs, cards, toasts
+components/layout     sidebar, toolbar, error screens
+components/Artisan    overview, ledger, inventory, udhaar, reports, gallery, scan to list, settings
+components/Visitor    heritage map, directory, profiles, product view
+lib/                  the business rules: money, ledger, inventory, voice, dates
+services/             Firebase, data access, API client
+server/               API server: sign-in checks, roles, AI, security headers
+firestore.rules       database access rules
+tests/                unit, API, rules, integration and browser tests
+MewarSync-Demo/       screenshots and the preview video
+```
+
+---
+
+## A few words used here
+
+| Word | Meaning |
+| --- | --- |
+| Bahi-khata | The traditional cloth-bound account book |
+| Udhaar | Credit, money to be paid later |
+| Galla | The cash box. "Today's galla" is the cash that came in today |
+| Jharokha | A carved overhanging window (it's in the logo) |
+| Jaali | Carved stone lattice (it's the faint background pattern) |
+| Khamma Ghani | A respectful Mewari greeting |
+
+<p align="center"><i>Khamma Ghani. Made for the artisans of Mewar.</i></p>
