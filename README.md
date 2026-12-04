@@ -9,6 +9,10 @@
   <a href="MewarSync-Demo/video/MewarSync-preview.mp4">▶ Watch the 20-second preview</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/dhruvin241/Mewar-sync/actions/workflows/tests.yml"><img src="https://github.com/dhruvin241/Mewar-sync/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a>
+</p>
+
 ---
 
 ## Why we made this
