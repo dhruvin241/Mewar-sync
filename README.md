@@ -128,7 +128,7 @@ git clone https://github.com/dhruvin241/Mewar-sync.git
 cd Mewar-sync
 npm install
 cp .env.example .env     # then fill in your own values
-npm run dev              # starts the API on :8787 and the web app with Vite
+npm run dev              # API on :8787, app on http://localhost:3000
 ```
 
 What goes in `.env`:
@@ -153,6 +153,18 @@ npm run test:rules       # Firestore rules tests (uses the emulator)
 npm run test:integration # data-layer tests against the emulators
 npm run test:e2e         # browser tests with Playwright
 ```
+
+### If something goes wrong
+
+These are the errors people usually hit the first time, and what they mean:
+
+| You see | What to do |
+|---|---|
+| `Unknown file extension ".ts"` when the server starts | Your Node is too old. The server runs TypeScript directly, which needs Node 22.18 or newer. Run `node -v` to check (or `nvm use`, the repo has an `.nvmrc`). |
+| `FIREBASE_PROJECT_ID (or VITE_FIREBASE_PROJECT_ID) must be set…` | `.env` is missing or the Firebase lines are still the placeholder values. Copy them from Firebase console → Project settings → Your apps. |
+| `Port 8787 is already in use…` | Another copy of the API is still running. Close it, or put a different `PORT=` in `.env`. |
+| "AI features are not available right now" in the app | `GEMINI_API_KEY` isn't set. That's fine for trying things out; the ledger, stock and map all work without it. For fake AI answers locally, set `AI_PROVIDER=mock`. |
+| Photo upload fails | Fill in `VITE_CLOUDINARY_CLOUD_NAME` and an **unsigned** upload preset in `VITE_CLOUDINARY_UPLOAD_PRESET`. |
 
 ---
 
